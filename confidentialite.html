@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PilluSmart — Confidentialité</title>
+<style>
+  :root { --fond: #fdfcff; --texte: #1b1b21; --discret: #5b5d72; --accent: #3f51b5; --bord: #dcdde8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fond: #131318; --texte: #e4e1e9; --discret: #c5c5d4; --accent: #b9c3ff; --bord: #3a3b47; }
+  }
+  body { margin: 0; background: var(--fond); color: var(--texte);
+         font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+  nav a { padding: .35rem .9rem; border: 1px solid var(--bord); border-radius: 1rem;
+          color: var(--accent); text-decoration: none; font-weight: 600; }
+  h1 { font-size: 1.7rem; margin: .5rem 0 .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  section { border-top: 1px solid var(--bord); margin-top: 2.5rem; padding-top: 1rem; }
+  .date { color: var(--discret); }
+  .resume { border-left: 4px solid var(--accent); padding: .5rem 1rem; margin: 1rem 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<nav>
+  <a href="#fr" lang="fr">Français</a>
+  <a href="#nl" lang="nl">Nederlands</a>
+  <a href="#de" lang="de">Deutsch</a>
+  <a href="#en" lang="en">English</a>
+</nav>
+
+<!-- ====================================================== FRANÇAIS -->
+<section id="fr" lang="fr">
+<h1>PilluSmart — Politique de confidentialité</h1>
+<p class="date">Dernière mise à jour : 30 novembre 2026</p>
+
+<p class="resume"><strong>En bref :</strong> vos données de santé restent sur votre téléphone, chiffrées.
+PilluSmart n'a ni compte, ni serveur, ni publicité, ni statistiques d'utilisation.
+Personne d'autre que vous ne peut les lire, pas même le développeur.</p>
+
+<h2>Qui est responsable ?</h2>
+<p>PilluSmart est développée par Arnaud Huet (Belgique).
+Contact : <a href="mailto:chasha.claude@gmail.com">chasha.claude@gmail.com</a>.</p>
+
+<h2>Quelles données, et où ?</h2>
+<p>Ce que vous encodez : médicaments, horaires de prise, prises effectuées ou sautées, stock,
+rappels de suivi (rendez-vous, prises de sang, vaccins…), profils (par exemple un proche dont vous
+gérez les médicaments) et vos réglages.</p>
+<p>Ces données sont enregistrées <strong>uniquement sur votre téléphone</strong>, dans une base
+<strong>chiffrée</strong>. La clé de chiffrement est protégée par le coffre-fort du téléphone
+(Android Keystore). Elles ne sont envoyées à aucun serveur, ni au développeur, ni à des tiers.
+Elles sont exclues des sauvegardes automatiques d'Android.</p>
+
+<h2>Ce que l'app télécharge</h2>
+<p>PilluSmart se connecte à Internet seulement pour <strong>télécharger</strong>, jamais pour envoyer
+vos données :</p>
+<ul>
+  <li><strong>Le catalogue des médicaments</strong> (données publiques belges SAM de l'AFMPS/INAMI),
+      mis à jour une fois par mois depuis GitHub (github.com).</li>
+  <li><strong>La notice d'un médicament</strong>, quand vous l'ouvrez, depuis le site officiel de l'AFMPS ou de l'Agence européenne des médicaments (EMA).</li>
+</ul>
+<p>Comme pour toute page web, ces serveurs voient l'adresse IP de votre connexion et le fichier
+demandé (pour une notice : de quel médicament il s'agit). Aucune donnée personnelle de l'app ne
+leur est transmise.</p>
+
+<h2>Autorisations du téléphone</h2>
+<ul>
+  <li><strong>Notifications et alarmes exactes</strong> : pour les rappels de prise et de suivi, à l'heure.</li>
+  <li><strong>Démarrage du téléphone</strong> : pour reprogrammer les rappels après un redémarrage.</li>
+  <li><strong>Empreinte, visage ou code</strong> (si vous activez le verrouillage) : la vérification
+      est faite par Android ; l'app ne voit jamais votre empreinte ni votre visage.</li>
+  <li><strong>Internet</strong> : voir ci-dessus.</li>
+</ul>
+
+<h2>Ce que l'app ne fait pas</h2>
+<p>Pas de publicité, pas de traceur, pas de statistiques d'utilisation, pas de rapport de plantage
+envoyé, pas de vente ni de partage de données.</p>
+
+<h2>Vos droits</h2>
+<p>Vos données sont sur votre téléphone : vous pouvez les consulter et les corriger dans l'app à tout
+moment. <strong>Désinstaller PilluSmart les efface définitivement.</strong> Le développeur ne détenant
+aucune de vos données, il ne peut ni les consulter, ni les restituer. Pour toute question, écrivez à
+l'adresse de contact ci-dessus. Vous pouvez aussi vous adresser à l'Autorité de protection des
+données (<a href="https://www.autoriteprotectiondonnees.be">autoriteprotectiondonnees.be</a>).</p>
+
+<h2>Changements</h2>
+<p>Si une future version propose une synchronisation entre appareils, elle sera facultative et
+chiffrée de bout en bout, et cette page sera mise à jour avant sa sortie.</p>
+</section>
+
+<!-- ====================================================== NEDERLANDS -->
+<section id="nl" lang="nl">
+<h1>PilluSmart — Privacybeleid</h1>
+<p class="date">Laatst bijgewerkt: 30 november 2026</p>
+
+<p class="resume"><strong>Kort:</strong> uw gezondheidsgegevens blijven versleuteld op uw telefoon.
+PilluSmart heeft geen account, geen server, geen reclame en geen gebruiksstatistieken.
+Niemand anders dan u kan ze lezen, ook de ontwikkelaar niet.</p>
+
+<h2>Wie is verantwoordelijk?</h2>
+<p>PilluSmart wordt ontwikkeld door Arnaud Huet (België).
+Contact: <a href="mailto:chasha.claude@gmail.com">chasha.claude@gmail.com</a>.</p>
+
+<h2>Welke gegevens, en waar?</h2>
+<p>Wat u invoert: geneesmiddelen, innametijden, genomen of overgeslagen innames, voorraad,
+opvolgingsherinneringen (afspraken, bloedafnames, vaccins…), profielen (bijvoorbeeld een naaste
+van wie u de geneesmiddelen beheert) en uw instellingen.</p>
+<p>Deze gegevens worden <strong>alleen op uw telefoon</strong> bewaard, in een
+<strong>versleutelde</strong> databank. De sleutel wordt beschermd door de kluis van de telefoon
+(Android Keystore). Ze worden naar geen enkele server gestuurd, niet naar de ontwikkelaar en niet
+naar derden. Ze zijn uitgesloten van de automatische back-ups van Android.</p>
+
+<h2>Wat de app downloadt</h2>
+<p>PilluSmart maakt alleen verbinding met internet om te <strong>downloaden</strong>, nooit om uw
+gegevens te versturen:</p>
+<ul>
+  <li><strong>De geneesmiddelencatalogus</strong> (openbare Belgische SAM-gegevens van het FAGG/RIZIV),
+      één keer per maand bijgewerkt via GitHub (github.com).</li>
+  <li><strong>De bijsluiter van een geneesmiddel</strong>, wanneer u die opent, van de officiële website van het FAGG of van het Europees Geneesmiddelenbureau (EMA).</li>
+</ul>
+<p>Zoals bij elke webpagina zien deze servers het IP-adres van uw verbinding en het gevraagde
+bestand (bij een bijsluiter: om welk geneesmiddel het gaat). Er worden geen persoonlijke gegevens
+uit de app doorgegeven.</p>
+
+<h2>Toestemmingen van de telefoon</h2>
+<ul>
+  <li><strong>Meldingen en exacte alarmen</strong>: voor herinneringen op tijd.</li>
+  <li><strong>Opstarten van de telefoon</strong>: om herinneringen na een herstart opnieuw in te plannen.</li>
+  <li><strong>Vingerafdruk, gezicht of code</strong> (als u de vergrendeling inschakelt): de controle
+      gebeurt door Android; de app ziet nooit uw vingerafdruk of gezicht.</li>
+  <li><strong>Internet</strong>: zie hierboven.</li>
+</ul>
+
+<h2>Wat de app niet doet</h2>
+<p>Geen reclame, geen trackers, geen gebruiksstatistieken, geen crashrapporten, geen verkoop of
+delen van gegevens.</p>
+
+<h2>Uw rechten</h2>
+<p>Uw gegevens staan op uw telefoon: u kunt ze altijd in de app bekijken en verbeteren.
+<strong>PilluSmart verwijderen wist ze definitief.</strong> De ontwikkelaar bezit geen enkele van uw
+gegevens en kan ze dus niet inkijken of teruggeven. Met vragen kunt u terecht op het
+contactadres hierboven, of bij de Gegevensbeschermingsautoriteit
+(<a href="https://www.gegevensbeschermingsautoriteit.be">gegevensbeschermingsautoriteit.be</a>).</p>
+
+<h2>Wijzigingen</h2>
+<p>Als een toekomstige versie synchronisatie tussen toestellen aanbiedt, zal die optioneel en
+end-to-end versleuteld zijn, en wordt deze pagina vóór de release bijgewerkt.</p>
+</section>
+
+<!-- ====================================================== DEUTSCH -->
+<section id="de" lang="de">
+<h1>PilluSmart — Datenschutzerklärung</h1>
+<p class="date">Zuletzt aktualisiert: 30. November 2026</p>
+
+<p class="resume"><strong>Kurz gesagt:</strong> Ihre Gesundheitsdaten bleiben verschlüsselt auf Ihrem
+Telefon. PilluSmart hat kein Konto, keinen Server, keine Werbung und keine Nutzungsstatistiken.
+Niemand außer Ihnen kann sie lesen, auch nicht der Entwickler.</p>
+
+<h2>Wer ist verantwortlich?</h2>
+<p>PilluSmart wird von Arnaud Huet (Belgien) entwickelt.
+Kontakt: <a href="mailto:chasha.claude@gmail.com">chasha.claude@gmail.com</a>.</p>
+
+<h2>Welche Daten, und wo?</h2>
+<p>Was Sie eingeben: Medikamente, Einnahmezeiten, genommene oder ausgelassene Einnahmen, Vorrat,
+Nachsorge-Erinnerungen (Termine, Blutabnahmen, Impfungen…), Profile (zum Beispiel eine angehörige
+Person, deren Medikamente Sie verwalten) und Ihre Einstellungen.</p>
+<p>Diese Daten werden <strong>nur auf Ihrem Telefon</strong> gespeichert, in einer
+<strong>verschlüsselten</strong> Datenbank. Der Schlüssel wird vom Tresor des Telefons geschützt
+(Android Keystore). Sie werden an keinen Server gesendet, weder an den Entwickler noch an Dritte.
+Sie sind von den automatischen Android-Sicherungen ausgeschlossen.</p>
+
+<h2>Was die App herunterlädt</h2>
+<p>PilluSmart verbindet sich nur mit dem Internet, um etwas <strong>herunterzuladen</strong>, nie um
+Ihre Daten zu senden:</p>
+<ul>
+  <li><strong>Den Medikamentenkatalog</strong> (öffentliche belgische SAM-Daten der FAGG/LIKIV),
+      einmal im Monat über GitHub (github.com) aktualisiert.</li>
+  <li><strong>Die Packungsbeilage eines Medikaments</strong>, wenn Sie sie öffnen, von der offiziellen Website der FAGG oder der Europäischen Arzneimittel-Agentur (EMA).</li>
+</ul>
+<p>Wie bei jeder Webseite sehen diese Server die IP-Adresse Ihrer Verbindung und die angeforderte
+Datei (bei einer Packungsbeilage: um welches Medikament es geht). Es werden keine persönlichen
+Daten aus der App übermittelt.</p>
+
+<h2>Berechtigungen des Telefons</h2>
+<ul>
+  <li><strong>Benachrichtigungen und exakte Alarme</strong>: für pünktliche Erinnerungen.</li>
+  <li><strong>Start des Telefons</strong>: um Erinnerungen nach einem Neustart neu zu planen.</li>
+  <li><strong>Fingerabdruck, Gesicht oder Code</strong> (wenn Sie die Sperre aktivieren): die Prüfung
+      erfolgt durch Android; die App sieht nie Ihren Fingerabdruck oder Ihr Gesicht.</li>
+  <li><strong>Internet</strong>: siehe oben.</li>
+</ul>
+
+<h2>Was die App nicht tut</h2>
+<p>Keine Werbung, keine Tracker, keine Nutzungsstatistiken, keine Absturzberichte, kein Verkauf
+oder Teilen von Daten.</p>
+
+<h2>Ihre Rechte</h2>
+<p>Ihre Daten sind auf Ihrem Telefon: Sie können sie jederzeit in der App einsehen und
+korrigieren. <strong>Das Deinstallieren von PilluSmart löscht sie endgültig.</strong> Der Entwickler
+besitzt keine Ihrer Daten und kann sie daher weder einsehen noch herausgeben. Bei Fragen schreiben
+Sie an die obige Kontaktadresse oder wenden Sie sich an die Datenschutzbehörde
+(<a href="https://www.datenschutzbehorde.be">datenschutzbehorde.be</a>).</p>
+
+<h2>Änderungen</h2>
+<p>Falls eine künftige Version eine Synchronisierung zwischen Geräten anbietet, wird sie freiwillig
+und Ende-zu-Ende-verschlüsselt sein, und diese Seite wird vorher aktualisiert.</p>
+</section>
+
+<!-- ====================================================== ENGLISH -->
+<section id="en" lang="en">
+<h1>PilluSmart — Privacy policy</h1>
+<p class="date">Last updated: 30 November 2026</p>
+
+<p class="resume"><strong>In short:</strong> your health data stays on your phone, encrypted.
+PilluSmart has no account, no server, no ads and no usage statistics.
+Nobody but you can read it, not even the developer.</p>
+
+<h2>Who is responsible?</h2>
+<p>PilluSmart is developed by Arnaud Huet (Belgium).
+Contact: <a href="mailto:chasha.claude@gmail.com">chasha.claude@gmail.com</a>.</p>
+
+<h2>What data, and where?</h2>
+<p>What you enter: medicines, dose times, doses taken or skipped, stock, check-up reminders
+(appointments, blood tests, vaccines…), profiles (for example a relative whose medicines you
+manage) and your settings.</p>
+<p>This data is stored <strong>only on your phone</strong>, in an <strong>encrypted</strong>
+database. The key is protected by the phone's secure storage (Android Keystore). It is never sent
+to any server, to the developer or to third parties. It is excluded from Android's automatic
+backups.</p>
+
+<h2>What the app downloads</h2>
+<p>PilluSmart only connects to the Internet to <strong>download</strong>, never to send your data:</p>
+<ul>
+  <li><strong>The medicine catalogue</strong> (public Belgian SAM data from FAMHP/RIZIV-INAMI),
+      updated once a month from GitHub (github.com).</li>
+  <li><strong>A medicine's package leaflet</strong>, when you open it, from the official website of the FAMHP or the European Medicines Agency (EMA).</li>
+</ul>
+<p>As with any web page, these servers see your connection's IP address and the requested file
+(for a leaflet: which medicine it is about). No personal data from the app is sent to them.</p>
+
+<h2>Phone permissions</h2>
+<ul>
+  <li><strong>Notifications and exact alarms</strong>: for on-time reminders.</li>
+  <li><strong>Phone start-up</strong>: to reschedule reminders after a restart.</li>
+  <li><strong>Fingerprint, face or PIN</strong> (if you turn on the app lock): the check is done by
+      Android; the app never sees your fingerprint or face.</li>
+  <li><strong>Internet</strong>: see above.</li>
+</ul>
+
+<h2>What the app does not do</h2>
+<p>No ads, no trackers, no usage statistics, no crash reports sent, no selling or sharing of data.</p>
+
+<h2>Your rights</h2>
+<p>Your data is on your phone: you can view and correct it in the app at any time.
+<strong>Uninstalling PilluSmart erases it permanently.</strong> The developer holds none of your
+data and therefore cannot view or return it. For any question, write to the contact address above,
+or contact the Belgian Data Protection Authority
+(<a href="https://www.dataprotectionauthority.be">dataprotectionauthority.be</a>).</p>
+
+<h2>Changes</h2>
+<p>If a future version offers syncing between devices, it will be optional and end-to-end
+encrypted, and this page will be updated before it is released.</p>
+</section>
+</main>
+</body>
+</html>
